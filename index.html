@@ -250,6 +250,61 @@ footer {
     border-bottom: 1px solid #eadb9c;
 }
 
+
+/* CÁC MỤC TRONG BÀI 2: LUYỆN TẬP, VẬN DỤNG VÀ CANVA */
+.lesson-options {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    padding: 14px;
+    align-items: stretch;
+}
+
+.lesson-options > details {
+    margin: 0;
+    min-width: 0;
+}
+
+.lesson-options .canva-resource {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    min-height: 47px;
+    box-sizing: border-box;
+    padding: 13px 15px;
+    border: 1px solid #eadb9c;
+    border-radius: 10px;
+    background: #fff8df;
+    color: #594313;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background 0.2s, border-color 0.2s;
+}
+
+.lesson-options .canva-resource:hover {
+    background: #ffedaa;
+    border-color: #e6c13b;
+}
+
+.lesson-options .canva-resource span {
+    display: grid;
+    place-items: center;
+    flex: 0 0 23px;
+    width: 23px;
+    height: 23px;
+    border-radius: 50%;
+    background: #ffda55;
+    color: #493810;
+}
+
+@media (max-width: 600px) {
+    .lesson-options {
+        grid-template-columns: 1fr;
+    }
+}
+
 .document details {
     margin: 12px 14px;
     border: 1px solid #eadb9c;
@@ -622,21 +677,73 @@ body.profile-view .profile:target{display:block}
 <li><strong>Học máy (Machine Learning):</strong> Hệ thống được huấn luyện bằng dữ liệu để cải thiện khả năng dịch, hiểu ngôn ngữ và phản hồi.</li>
 <li><strong>Phân tích ngữ cảnh:</strong> Giúp xác định ý nghĩa của từ và câu theo tình huống, hạn chế hiểu nhầm.</li>
 <li><strong>Tính linh hoạt:</strong> Giúp hệ thống xử lý nhiều loại câu hỏi, yêu cầu và tình huống khác nhau.</li>
-<li><strong>Tương tác người – máy:</strong> Giúp trợ lí ảo tiếp nhận yêu cầu và phản hồi thuận tiện, tự nhiên.</li>
+<li><strong>Tương tác người – máy:</strong> Giúp trợ lí ảo tiếp nhận yêu cầu và phản hồi phù hợp với người dùng.</li>
 </ul>
 </div>
 </details>
 <details>
 <summary>Vận dụng</summary>
 <div class="question">
-<p><strong>Yêu cầu: Tìm hiểu về khả năng của các trợ lí ảo Siri (Apple), Cortana (Microsoft), Alexa (Amazon),…</strong></p>
-<p><strong>Siri (Apple):</strong> Được tích hợp trên iPhone, iPad, Mac và Apple Watch. Siri có thể trả lời câu hỏi, đặt lịch, gửi tin nhắn, gọi điện, tìm kiếm thông tin và điều khiển một số thiết bị thông minh trong nhà.</p>
-<p><strong>Cortana (Microsoft):</strong> Là trợ lí ảo của Microsoft, từng được tích hợp trong Windows và các dịch vụ của hãng. Cortana hỗ trợ tìm kiếm, nhắc việc, lịch hẹn và một số tác vụ liên quan đến dịch vụ Microsoft.</p>
-<p><strong>Alexa (Amazon):</strong> Được sử dụng trên loa thông minh Amazon Echo và các thiết bị tương thích. Alexa có thể đọc tin tức, phát nhạc, đặt báo thức, điều khiển thiết bị nhà thông minh và kết nối với các dịch vụ thông qua Skills.</p>
-<p><em>Lưu ý: Khả năng và mức độ hỗ trợ của mỗi trợ lí có thể thay đổi tùy thiết bị, quốc gia, ngôn ngữ và phiên bản dịch vụ.</em></p>
+<p><strong>Yêu cầu:</strong> Hãy truy cập Internet để tìm hiểu về khả năng của các trợ lí ảo Siri (Apple), Cortana (Microsoft), Alexa (Amazon),…</p>
+<p><strong>Lời giải:</strong></p>
+<ul>
+<li><strong>Siri (Apple):</strong> Là trợ lí ảo được tích hợp sẵn trên các thiết bị của Apple như iPhone, iPad, Mac và Apple Watch. Siri có thể thực hiện nhiều nhiệm vụ, bao gồm trả lời câu hỏi, đặt lịch hẹn, gửi tin nhắn, gọi điện, tìm kiếm thông tin trên Internet, điều khiển các thiết bị thông minh trong nhà và nhiều chức năng khác. Siri cũng có khả năng học từ các tương tác với người dùng để cung cấp phản hồi cá nhân hóa và cải thiện trải nghiệm sử dụng.</li>
+<li><strong>Cortana (Microsoft):</strong> Là trợ lí ảo của Microsoft, ban đầu được giới thiệu trên hệ điều hành Windows Phone và sau đó được tích hợp vào hệ điều hành Windows 10 và nhiều dịch vụ của Microsoft. Cortana có thể thực hiện các chức năng tương tự như Siri, bao gồm tìm kiếm trên web, lên lịch, gửi email, thực hiện cuộc gọi, cài đặt báo thức, nhắc nhở và nhiều hơn nữa. Nó cũng có khả năng tích hợp với các ứng dụng và dịch vụ của Microsoft như Office 365, Outlook và Skype.</li>
+<li><strong>Alexa (Amazon):</strong> Là trợ lí ảo được phát triển bởi Amazon và tích hợp trong các thiết bị như loa thông minh Amazon Echo và các thiết bị thông minh khác. Alexa có thể thực hiện các chức năng như đọc tin tức, phát nhạc, thiết lập báo thức, điều khiển các thiết bị thông minh trong nhà, đặt mua hàng trên Amazon và thực hiện các tác vụ thông qua việc kết nối với các ứng dụng và dịch vụ khác thông qua các kỹ thuật giao tiếp như API và Skills Kit.</li>
+</ul>
 </div>
 </details>
 </div>
+
+<!-- BÀI 2 -->
+<div class="document">
+<h3>Bài 2: Trí tuệ nhân tạo trong khoa học và đời sống</h3>
+<div class="lesson-options">
+<details>
+<summary>Luyện tập 1</summary>
+<div class="question">
+<p><strong>Yêu cầu:</strong> ChatGPT là một hệ thống AI sử dụng ngôn ngữ để tương tác với con người. Hãy nêu một vài ứng dụng AI sử dụng hình ảnh để tương tác.</p>
+<p><strong>Lời giải:</strong> Có một số ứng dụng AI sử dụng hình ảnh để tương tác với con người. Dưới đây là một số ví dụ:</p>
+<ul>
+<li><strong>Nhận dạng khuôn mặt:</strong> Xử lý ảnh y tế.</li>
+<li><strong>Ứng dụng mua sắm:</strong> Có thể tìm kiếm và mua sản phẩm qua hình ảnh.</li>
+<li><strong>Làm đẹp ảnh:</strong> Chỉnh sửa và chế ảnh tự động.</li>
+</ul>
+</div>
+</details>
+<details>
+<summary>Luyện tập 2</summary>
+<div class="question">
+<p><strong>Yêu cầu:</strong> Vì sao cần ngăn cấm việc giao toàn quyền quyết định cho AI điều khiển vũ khí sát thương?</p>
+<p><strong>Lời giải:</strong> Việc ngăn cấm giao toàn quyền quyết định cho trí tuệ nhân tạo (AI) điều khiển vũ khí sát thương là một vấn đề đáng quan ngại với nhiều lý do sau:</p>
+<ul>
+<li><strong>Thiếu trách nhiệm và đạo đức:</strong> AI không có khả năng đạo đức và cảm thông như con người. Nó chỉ thực hiện theo lệnh và thuật toán được lập trình. Do đó, việc giao toàn quyền quyết định cho AI trong việc sử dụng vũ khí sát thương có thể dẫn đến các hành động không đạo đức và thiếu trách nhiệm.</li>
+<li><strong>Rủi ro mất kiểm soát:</strong> Khi giao toàn quyền quyết định cho AI, có nguy cơ mất kiểm soát và không thể dừng lại các hành động của vũ khí một khi chúng được kích hoạt. Điều này có thể dẫn đến hậu quả không lường trước và không thể kiểm soát được.</li>
+<li><strong>Sự cố kỹ thuật và hiểu biết hạn chế:</strong> AI có thể gặp phải các sự cố kỹ thuật không mong muốn, hoặc không thể hiểu đúng bản chất của tình huống. Điều này có thể dẫn đến các hành động vô lý hoặc gây tổn thương không cần thiết.</li>
+<li><strong>Tăng nguy cơ cho cuộc chiến tranh tự động:</strong> Việc sử dụng AI trong việc điều khiển vũ khí sát thương có thể tạo ra các hệ thống vũ khí tự động hoàn toàn, dẫn đến việc xảy ra cuộc chiến tranh tự động mà không có sự can thiệp hoặc kiểm soát từ con người.</li>
+<li><strong>Đe dọa cho an ninh toàn cầu:</strong> Sự phát triển của vũ khí sử dụng AI có thể tạo ra một đe dọa lớn đến an ninh toàn cầu, khi các hệ thống này có thể được sử dụng một cách không kiểm soát và không có sự can thiệp từ các cơ quan quốc tế.</li>
+</ul>
+</div>
+</details>
+<details>
+<summary>Vận dụng</summary>
+<div class="question">
+<p><strong>Yêu cầu:</strong> Hãy tìm hiểu cách thức hoạt động của ứng dụng tìm đường trên Google Maps để nhận biết các biểu hiện “thông minh” của ứng dụng này.</p>
+<p><strong>Lời giải:</strong> Google Maps là một ứng dụng điều hướng được phát triển bởi Google, và nó tích hợp nhiều tính năng thông minh để cung cấp thông tin địa lý và điều hướng hiệu quả cho người dùng. Dưới đây là một số biểu hiện "thông minh" của ứng dụng này:</p>
+<ul>
+<li><strong>Thu thập dữ liệu trên toàn cầu:</strong> Google Maps sử dụng dữ liệu từ nhiều người dùng để cập nhật thông tin về giao thông, điểm đến và các địa điểm khác. Dữ liệu được cập nhật liên tục để tăng tính chính xác và tin cậy.</li>
+<li><strong>Phân tích giao thông thời gian thực:</strong> Google Maps sử dụng dữ liệu giao thông để đánh giá tình trạng trên các tuyến đường. Ứng dụng có khả năng dự đoán thời gian di chuyển dựa trên tình trạng giao thông hiện tại và lịch sử di chuyển.</li>
+<li><strong>Đề xuất tuyến đường tối ưu:</strong> Dựa trên thông tin giao thông và địa lý, Google Maps tự động đề xuất các tuyến đường phù hợp, giúp tiết kiệm thời gian và năng lượng.</li>
+<li><strong>Thay đổi giao diện ngày và đêm:</strong> Google Maps có thể thay đổi giao diện dựa trên thời gian trong ngày. Ví dụ, vào ban đêm, ứng dụng chuyển sang chế độ tối để giảm độ sáng và giúp người dùng dễ nhìn hơn.</li>
+<li><strong>Gợi ý điểm đến:</strong> Ứng dụng gợi ý các địa điểm xung quanh vị trí hiện tại hoặc địa điểm đã tìm kiếm, như nhà hàng, khách sạn và cửa hàng, dựa trên thông tin liên quan và lựa chọn của người dùng.</li>
+<li><strong>Tìm kiếm bằng giọng nói:</strong> Google Maps cho phép người dùng tìm kiếm và điều hướng bằng giọng nói, giúp tương tác thuận tiện hơn khi đang di chuyển.</li>
+</ul>
+</div>
+</details>
+<a class="canva-resource" href="https://canva.link/nvud973dm13sbf5" target="_blank" rel="noopener noreferrer">Bài thuyết trình trên Canva <span>↗</span></a>
+</div>
+</div>
+
 
 <!-- BÀI 3 -->
 <div class="document">
